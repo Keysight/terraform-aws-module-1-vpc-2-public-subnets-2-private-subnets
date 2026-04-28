@@ -49,7 +49,7 @@ variable "Public2SubnetAvailabilityZone" {
 }
 
 variable "Public2SubnetCidrBlock" {
-	default = "10.0.10.0/24"
+	default = "10.0.11.0/24"
 	type = string
 }
 
