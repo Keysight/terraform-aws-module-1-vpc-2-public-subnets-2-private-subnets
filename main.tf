@@ -122,6 +122,15 @@ resource "aws_security_group_rule" "Public2Ingress1" {
 	protocol = "-1"
 	from_port = 0
 	to_port = 0
+	source_security_group_id = aws_security_group.Public2SecurityGroup.id
+}
+
+resource "aws_security_group_rule" "Public2Ingress2" {
+	type = "ingress"
+	security_group_id = aws_security_group.Public2SecurityGroup.id
+	protocol = "-1"
+	from_port = 0
+	to_port = 0
 	source_security_group_id = aws_security_group.Public1SecurityGroup.id
 }
 
